@@ -16,3 +16,9 @@
     <li>Aglomeración.</li>
 </ul>
 
+<h2>Poster</h2>
+
+<h2>Implementación</h2>
+
+<h2>Vídeo del proyecto</h2>
+
