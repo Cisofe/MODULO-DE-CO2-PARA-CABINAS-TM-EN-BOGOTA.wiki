@@ -6,6 +6,6 @@
 
 <img src="https://github.com/Cisofe/MODULO-DE-CO2-PARA-CABINAS-TM-EN-BOGOTA/blob/main/Diagramas/Diagrama%20Tecnol%C3%B3gico%20M%C3%B3dulo%20de%20CO2%20para%20TM.drawio.png" alt="Diagrama tecnológico" width="50%">
 
-#Diagrama de flujo general del proyecto
+# Diagrama de flujo general del proyecto
 
-#Impacto ambiental y acciones propuestas de mitigación
+# Impacto ambiental y acciones propuestas de mitigación
