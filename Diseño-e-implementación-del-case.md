@@ -7,6 +7,9 @@ La escala utilizada para el bus fue 22:1 mm, y las medidas utilizadas se basaron
 
 # Diseño corte
 
+![Imagen de WhatsApp 2025-07-23 a las 06 53 04_661088b5](https://github.com/user-attachments/assets/404d94ea-dca8-4168-8555-31fa9be4cb9c)
+
+
 # Evidencias de implementación
 
 ![Imagen de WhatsApp 2025-07-23 a las 05 15 11_61f49255](https://github.com/user-attachments/assets/648b9cf6-d7df-4778-93aa-b1a7d4518135)
