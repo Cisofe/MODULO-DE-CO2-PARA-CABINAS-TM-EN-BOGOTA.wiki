@@ -12,7 +12,8 @@
 
 # Diagrama de flujo servidor web
 
-<img width="1024" height="1536" alt="image" src="https://github.com/user-attachments/assets/75696b88-fe5e-4176-b451-6f3d0f94f9ba" />
+<img width=70% alt="INICIO (2)" src="https://github.com/user-attachments/assets/ff8fd978-36bf-4587-9e30-d162a87d8997" />
+
 
 
 # Impacto ambiental y acciones propuestas de mitigación
