@@ -12,6 +12,9 @@ Durante el proceso de soldadura en el laboratorio de Mecatrónica de la UNAL, se
 
 ## Construccion del case
 
+![Imagen de WhatsApp 2025-07-23 a las 05 15 11_61f49255](https://github.com/user-attachments/assets/648b9cf6-d7df-4778-93aa-b1a7d4518135)
+
+
 Razón por la cual no se finalizó completamente:
 Debido a limitaciones de tiempo y disponibilidad de recursos, no fue posible integrar el sistema de aire que se había planificado originalmente.
 
