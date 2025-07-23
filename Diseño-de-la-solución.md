@@ -8,4 +8,7 @@
 
 # Diagrama de flujo general del proyecto
 
+![Imagen de WhatsApp 2025-07-23 a las 06 10 49_dedbfb4a](https://github.com/user-attachments/assets/31df3e52-5939-46ad-9c7b-2f200ba4b958)
+
+
 # Impacto ambiental y acciones propuestas de mitigación
