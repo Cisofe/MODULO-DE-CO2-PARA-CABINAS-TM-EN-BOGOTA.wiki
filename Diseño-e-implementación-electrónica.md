@@ -1,5 +1,7 @@
 # Imágenes sobre los diseños creados (papel/tablero) sobre las tecnologías a usar
 
+<img src="https://github.com/Cisofe/MODULO-DE-CO2-PARA-CABINAS-TM-EN-BOGOTA/blob/main/Evidencias/PCB%20boceto.jpeg" alt="Boceto" width="40%">
+
 ## Diseño de PCB en KiCad
 
 **Parte frontal:**
@@ -15,6 +17,10 @@
 <img src="https://github.com/Cisofe/MODULO-DE-CO2-PARA-CABINAS-TM-EN-BOGOTA/blob/main/PCB/PCB_Back_Modulo_CO2_de_bus_TM.png" width="60%">
 
 <a href="https://github.com/Cisofe/MODULO-DE-CO2-PARA-CABINAS-TM-EN-BOGOTA/blob/main/PCB/PCB_Back_Modulo_CO2_de_bus_TM.pdf" target="_blank" title="PCB_parte trasera.pdf">PCB_parte trasera</a>
+
+<br>
+
+Para el diseño de KiCad, se hizo uso de la herramienta "Saturn PCB Design Toolkit Version 8.41" específicamente para determinar con precisión el ancho de las trazas encargadas de llevar la corriente al circuito, como lo es la que conecta al jack barrel con el buck regulador, y la que conecta al condensador "bulk" electrolítico. El estandar empleado para la configuración de la herramienta fue “Standard for Determining Current-Carrying Capacity in Printed Board Design”, más conocido como IPC-2152. La corriente se determinó utilizando los valores máximos que cada componente podría alcanzar, lo cual resultó en una estimación de 1.21A para la salida del Buck regulador, aunque se terminó usando el valor de salida continua del buck, 1.5A. Para 1.5A, parámetros generales y un "Aumento de temperatura" de 15°C, un peso de base de cobre de 1 oz y un espesor de recubrimiento o chapado de 18 um, se obtuvo que el ancho del conductor debería ser 0.7058 mm. En el caso de la corriente proveniente del adaptador, 2A, bajo los mismos parámetros, se obtuvo que el ancho de la pista debería ser de 1.0496 mm. 
 
 ## Diseño esquemático del circuito
 
@@ -49,7 +55,7 @@
 
 **Parte frontal**
 
-<img src=https://github.com/Cisofe/MODULO-DE-CO2-PARA-CABINAS-TM-EN-BOGOTA/blob/main/Evidencias/Evidencia_soldadura_smd.jpeg"" width="40%" title="Parte frontal">
+<img src="https://github.com/Cisofe/MODULO-DE-CO2-PARA-CABINAS-TM-EN-BOGOTA/blob/main/Evidencias/Evidencia_soldadura_smd.jpeg" width="40%" title="Parte frontal">
 
 ## Imagen de la PCB con los sensores, actuadores y demás componentes interconectados
 
