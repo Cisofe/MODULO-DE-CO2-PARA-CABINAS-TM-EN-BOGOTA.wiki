@@ -1,4 +1,4 @@
-# Imágenes sobre los diseños creados (papel/tablero) sobre las tecnologías a usar
+## Imágenes sobre los diseños creados (papel/tablero) sobre las tecnologías a usar
 
 <img src="https://github.com/Cisofe/MODULO-DE-CO2-PARA-CABINAS-TM-EN-BOGOTA/blob/main/Evidencias/PCB%20boceto.jpeg" alt="Boceto" width="40%">
 
