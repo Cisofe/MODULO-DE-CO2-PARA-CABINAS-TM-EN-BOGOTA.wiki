@@ -16,13 +16,13 @@ Durante el proceso de soldadura en el laboratorio de Mecatrónica de la UNAL, se
 
 
 Razón por la cual no se finalizó completamente:
-Debido a limitaciones de tiempo y disponibilidad de recursos, no fue posible integrar el sistema de aire que se había planificado originalmente.
+Debido a limitaciones de tiempo y recursos, no se logró implementar el sistema de aire que se había planteado en el diseño inicial.
 
 Qué se logró:
-Se construyó el vagón del case a escala, utilizando acetato para simular las ventanas y silicona como material de ensamblaje.
+Se construyó el vagón del case a escala, utilizando acetato como material principal y silicona para el ensamblaje.
 
 Qué faltó:
 
-Incorporar el sistema de aire.
+Integrar el sistema de aire.
 
-Finalizar detalles estructurales y funcionales del case. 
+Completar detalles funcionales del diseño final.
