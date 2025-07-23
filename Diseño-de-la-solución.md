@@ -17,3 +17,5 @@
 
 
 # Impacto ambiental y acciones propuestas de mitigación
+
+Un proyecto como el del módulo de CO2 para cabinas de buses TM no representaría un impacto ambiental significativo, tanto en el aspecto positivo, como negativo. El enfoque del proyecto está orientado principalmente al control y el estudio del micro-ecosistema interno de un bus, y los datos están enfocados en la relación entre las concentraciones elevadas de CO2 y la mala ventilación y aglomeración en espacios cerrados, por lo que no serviría para recolectar datos de estudio que beneficien el medio ambiente. Podría suponer un impacto positivo si se reflejara en los datos de concentraciones del CO2 la forma en la que la reposición de tropas de buses afecta el aire en los alrededores de las estaciones, pero los datos de CO2 como residuo de la respiración influiría demasiado en los datos como para que se disciernan significativamente. Por otro lado, el impacto negativo en el ambiente se reduciría principalmente al proceso de fabricación del módulo.
