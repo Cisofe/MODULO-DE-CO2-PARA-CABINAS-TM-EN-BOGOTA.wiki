@@ -16,7 +16,9 @@
     <li>Aglomeración.</li>
 </ul>
 
-<h2>Poster</h2>
+<h2>Poster</h2> 
+<img width="1587" height="2245" alt="poster png" src="https://github.com/user-attachments/assets/5ecf4db2-9f83-4d8e-b608-d9904e836810" />
+
 
 <h2>Implementación</h2>
 
