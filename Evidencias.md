@@ -10,3 +10,15 @@ El fabricante escogido para la PCB fue Yahiko. Cuando se recogió la PCB, todos 
 
 Durante el proceso de soldadura en el laboratorio de Mecatrónica de la UNAL, se encontró un error en la construcción de la PCB. Probando la conexión de los pads, se determinó que la causa no se encontraba en el diseño, pues hubiera sido algo encontrado durante las pruebas DRC y ERC; el error se encontró en un pad mal construido, pues pertenece a la Net "VDD" y está en conexión con la Net "GND", generando un cortocircuito. El proceso de soldadura se interrumpió, pues se trata de un problema significativo que impide completamente el funcionamiento de la placa PCB.
 
+Razón por la cual no se finalizó completamente:
+Debido a limitaciones de tiempo y recursos, no se logró implementar el sistema de aire que se había planteado en el diseño inicial.
+
+Qué se logró:
+Se construyó el vagón del case a escala, utilizando acetato como material principal y silicona para el ensamblaje.
+
+Qué faltó:
+
+Integrar el sistema de aire.
+
+Completar detalles funcionales del diseño final.
+
